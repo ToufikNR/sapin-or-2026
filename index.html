@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153d31">
+  <title>Sapin d'Or 2026 — Concours familial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="snow">✦　❄　✧　❄　✦</div>
+    <p class="eyebrow">LE GRAND CONCOURS FAMILIAL</p>
+    <h1>Le Sapin d’Or <span>2026</span></h1>
+    <p class="intro">À vous de désigner le plus beau sapin de la famille !</p>
+    <div class="hero-tag">🎄 Vote anonyme · Note sur 10 🎄</div>
+  </header>
+
+  <main>
+    <section class="notice">
+      <div class="notice-icon">⭐</div>
+      <div><strong>Comment participer ?</strong><p>Attribuez une note de 1 à 10 à chaque sapin. Vous pouvez modifier vos notes jusqu’à la clôture du concours.</p></div>
+    </section>
+
+    <div class="section-heading">
+      <div><p class="eyebrow dark">LES CANDIDATS</p><h2>Les sapins en compétition</h2></div>
+      <span id="tree-count" class="count"></span>
+    </div>
+
+    <div id="trees" class="tree-grid">
+      <div class="loading">Chargement des sapins…</div>
+    </div>
+
+    <section class="results" id="results">
+      <div class="results-title"><span>🏆</span><div><p class="eyebrow dark">LE PALMARÈS</p><h2>Classement provisoire</h2></div></div>
+      <p class="muted">Les résultats sont calculés à partir des notes reçues. Le classement s’actualise automatiquement.</p>
+      <div id="ranking"><p class="muted">Chargement du classement…</p></div>
+    </section>
+  </main>
+
+  <footer><span>🎄</span> Fait avec amour pour la famille <span>🎄</span><small>Les votes sont anonymes : aucun nom ni adresse e-mail n’est demandé.</small></footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
