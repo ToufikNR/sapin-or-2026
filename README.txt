@@ -20,7 +20,7 @@ Les votes sont partagés entre les téléphones grâce à Supabase.
 3) PUBLIER GRATUITEMENT
 - Crée un compte sur https://github.com/
 - Crée un nouveau dépôt public nommé sapin-or-2026.
-- Envoie tous les fichiers du dossier (index.html, style.css, app.js, config.js,
+- Envoie tous les fichiers du dossier (index.html, style.css, App.js, config.js,
   supabase-schema.sql, README.txt et le dossier photos).
 - Dans Settings > Pages, choisis Deploy from a branch, branche main, dossier /root,
   puis Save.
